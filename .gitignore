@@ -19,3 +19,9 @@ results.csv
 .DS_Store
 Thumbs.db
 .claude/
+
+# Data files (never publish lead/contact lists)
+*.zip
+*.csv
+*.xlsx
+data/
